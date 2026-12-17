@@ -23,8 +23,9 @@ Eight hours of drool is a grudge only a pillow can hold, six
 ignored alarms clear it of the lateness, and the final twist —
 being asked to serve as a character witness for the person who
 drooled on it — gives the pillow real nerve. It reads in one
-breath, stays family-friendly, and uses about two thirds of the
-160-character gate with no second joke padding it out.
+breath, stays family-friendly, and at 107 characters uses about
+two thirds of the 160-character gate with no second joke
+padding it out.
 
 ## Determinism
 

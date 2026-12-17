@@ -18,7 +18,9 @@ LINE = (
 
 def main() -> None:
     # The gate wants UTF-8 text of 1 to 160 characters, not only
-    # whitespace. Fail loudly here rather than ship an invalid line.
+    # whitespace. The line above is 107 characters, comfortably
+    # inside the cap, and this assert fails loudly rather than
+    # shipping an invalid line if it is ever edited past the gate.
     assert 1 <= len(LINE) <= 160, len(LINE)
     assert LINE.strip() == LINE and "\n" not in LINE
 
